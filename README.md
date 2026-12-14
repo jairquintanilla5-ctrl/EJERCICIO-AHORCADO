@@ -7,9 +7,9 @@ https://youtu.be/jox9s__GX8o
 
 Proyecto integrador: *El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas*
 
-## Integrantes
+## Nombre
 
-- Pablo Quintanilla (trabajo individual)
+- Pablo Quintanilla 
 
 Universidad Internacional del Ecuador (UIDE) | Materia: Lógica de programación
 
