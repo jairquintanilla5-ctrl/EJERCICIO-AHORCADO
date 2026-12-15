@@ -1,6 +1,8 @@
 # EJERCICIO-AHORCADO
 TAREA DEL JUEGO DEL AHORCADO
 https://youtu.be/jox9s__GX8o
+EXPLICACION DEL FUNCIONAMIENTO DEL CODIGO COMPLETO DEL JUEGO DEL AHORCADO
+https://youtu.be/0r0CvD64vr0
 # Nombre del proyecto
 
 **Juego del Ahorcado de vocabulario informático**
